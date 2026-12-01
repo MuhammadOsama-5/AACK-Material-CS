@@ -1,0 +1,14 @@
+Task 1: KNN Subscription Classifier
+Dataset rows: 4521
+Train/test rows: 3616 / 905
+
+Confusion matrix (rows = actual, columns = predicted, order: no, yes):
+[[756  45]
+ [ 97   7]]
+Precision: 0.135
+Recall:    0.067
+F1-score:  0.090
+ROC-AUC:   0.532
+
+False positive (FP): the model says a customer will subscribe but they do not, so the bank wastes calls on them.
+False negative (FN): the model says a customer will not subscribe but they would, so the bank misses a real customer.
