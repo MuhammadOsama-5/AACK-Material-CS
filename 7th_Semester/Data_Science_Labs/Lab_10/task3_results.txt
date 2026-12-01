@@ -1,0 +1,27 @@
+Task 3: Compare Two Classifiers Fairly
+Dataset rows: 4521
+Train/validation/test rows: 2712 / 904 / 905
+
+Validation F1-scores of the six candidates:
+  KNN (n_neighbors=3)          F1 = 0.126
+  KNN (n_neighbors=5)          F1 = 0.132
+  KNN (n_neighbors=9)          F1 = 0.118
+  Decision Tree (max_depth=3)  F1 = 0.053
+  Decision Tree (max_depth=5)  F1 = 0.068
+  Decision Tree (max_depth=8)  F1 = 0.230
+
+Chosen classifier: Decision Tree with max_depth=8 (validation F1 = 0.230)
+
+Final test results:
+Confusion matrix (rows = actual, columns = predicted, order: no, yes):
+[[777  24]
+ [ 91  13]]
+Precision: 0.351
+Recall:    0.125
+F1-score:  0.184
+ROC-AUC:   0.550
+
+Conclusion:
+The chosen model still has 91 false negatives, meaning it missed 91 of the 104 customers who actually subscribed.
+Its recall of 0.125 is low, so the bank would miss most real subscribers if it only called the customers this model predicts as yes.
+Because 'yes' is rare in this data, recall matters more than accuracy here, and better features or class balancing would be needed to raise it.
