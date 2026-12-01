@@ -1,0 +1,29 @@
+Task 2: Decision Tree Client Classifier
+Dataset rows: 4521
+Train/test rows: 3616 / 905
+
+Depth 4:
+Confusion matrix (rows = actual, columns = predicted, order: no, yes):
+[[800   1]
+ [104   0]]
+Precision: 0.000
+Recall:    0.000
+F1-score:  0.000
+ROC-AUC:   0.531
+
+Depth 8:
+Confusion matrix (rows = actual, columns = predicted, order: no, yes):
+[[788  13]
+ [104   0]]
+Precision: 0.000
+Recall:    0.000
+F1-score:  0.000
+ROC-AUC:   0.561
+
+Comparison:
+depth | F1-score | ROC-AUC
+------+----------+--------
+4     | 0.000    | 0.531
+8     | 0.000    | 0.561
+
+Neither depth has a better test F1 (both are 0.000, so neither tree correctly finds any 'yes' customer), but depth 8 ranks customers better with the higher ROC-AUC.
